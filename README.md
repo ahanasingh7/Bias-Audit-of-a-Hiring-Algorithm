@@ -1,4 +1,4 @@
-# Machine Learning Case Study 5
+# Machine Learning 
 ## Fairness-Aware Machine Learning: Bias Detection, Mitigation & Explainability
 
 ### 📌 Project Overview
