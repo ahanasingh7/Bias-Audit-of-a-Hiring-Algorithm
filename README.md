@@ -93,19 +93,19 @@ pip install numpy pandas scikit-learn aif360 shap
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/your-username/ML-Case-Study-5.git
+git clone https://github.com/your-username/ML.git
 ```
 
 2. Navigate to the project folder:
 
 ```bash
-cd ML-Case-Study-5
+cd ML
 ```
 
 3. Open the Jupyter Notebook:
 
 ```bash
-jupyter notebook Ahana_Case_Study_5.ipynb
+jupyter notebook bias_Audit_of_a_hearing_algorithm.ipynb
 ```
 
 4. Run all cells sequentially to execute the analysis.
@@ -115,13 +115,13 @@ jupyter notebook Ahana_Case_Study_5.ipynb
 ```text
 ML-Case-Study-5/
 │
-├── Ahana_Case_Study_5.ipynb
+├── bias_Audit_of_a_hearing_algorithm.ipynb
 └── README.md
 ```
 
 ### 💡 Conclusion
 
-This case study demonstrates how machine learning models can unintentionally reproduce societal biases and why fairness evaluation is important in automated decision-making systems.
+This demonstrates how machine learning models can unintentionally reproduce societal biases and why fairness evaluation is important in automated decision-making systems.
 
 By implementing Reweighing and Equalized Odds Post-processing, the project explores different approaches to reducing gender-based discrimination.
 
@@ -132,5 +132,5 @@ SHAP provides additional transparency by explaining the factors influencing mode
 ---
 
 **Author:** Ahana Singh  
-**Project:** Machine Learning Case Study 5  
+**Project:** Machine Learning 
 **Domain:** Artificial Intelligence & Machine Learning
